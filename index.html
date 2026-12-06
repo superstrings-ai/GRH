@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b111b">
   <title>GRH · Proof graphs of the Lean Riemann hypothesis</title>
+  <link rel="icon" type="image/svg+xml" href="assets/superstrings-tile-dark.svg">
+  <link rel="icon" type="image/png" href="assets/superstrings-tile-dark.png">
   <meta name="description" content="Blueprints and dependency graphs of the Lean formalization of the Riemann hypothesis, from the original archive through successive simplifications.">
   <style>
     :root {
@@ -22,7 +24,10 @@
     .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
     header.top { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
     .brand { display: flex; gap: 10px; align-items: center; font-weight: 650; letter-spacing: .01em; }
-    .brand .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 14px var(--cyan); }
+    .brand-group { display: flex; gap: 14px; align-items: center; }
+    .lab-logo { display: inline-flex; }
+    .lab-logo img { display: block; width: 32px; height: 32px; border-radius: 7px; }
+    .brand-sep { width: 1px; height: 22px; background: var(--line); }
     .top nav a { color: var(--muted); margin-left: 22px; font-size: 14px; }
     .top nav a:hover { color: var(--ink); }
     .hero { padding: 72px 0 40px; }
@@ -65,9 +70,14 @@
 <body>
   <div class="wrap">
     <header class="top">
-      <a class="brand" href="./"><span class="dot"></span>GRH</a>
+      <div class="brand-group">
+        <a class="lab-logo" href="https://superstrings.ai" title="Superstrings" aria-label="Superstrings"><img src="assets/superstrings-tile-dark.svg" alt="Superstrings" width="32" height="32"></a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <a class="brand" href="./">GRH</a>
+      </div>
       <nav>
-        <a href="https://github.com/DeepTheory-Labs/GRH">GitHub</a>
+        <a href="https://superstrings.ai">Superstrings</a>
+        <a href="https://github.com/superstrings-ai/GRH">GitHub</a>
         <a href="https://github.com/leanprover-community/riemann-hypothesis/tree/e7c8972c701d3396947808ab20cc16dc14623d33">Lean archive</a>
       </nav>
     </header>
@@ -129,11 +139,12 @@
 
     <p class="note">These graphs show the structure of the archive's proof. They do not verify it. Published
       stages are never changed; each simplification is added as a new stage. Sources:
-      <a href="https://github.com/DeepTheory-Labs/GRH">DeepTheory-Labs/GRH</a>.</p>
+      <a href="https://github.com/superstrings-ai/GRH">superstrings-ai/GRH</a>.</p>
 
     <footer>
       <span>Apache 2.0</span>
-      <a href="https://github.com/DeepTheory-Labs/GRH">Source</a>
+      <a href="https://superstrings.ai">A Superstrings project</a>
+      <a href="https://github.com/superstrings-ai/GRH">Source</a>
       <a href="https://github.com/leanprover-community/riemann-hypothesis">leanprover-community/riemann-hypothesis</a>
     </footer>
   </div>
